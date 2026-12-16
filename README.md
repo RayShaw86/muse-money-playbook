@@ -1,28 +1,11 @@
-# Muse Money Playbook
+# Muse Money Playbook — 赚钱实战手册（爆款蒸馏版）
 
-Distilled from viral Muse videos on Douyin (beginner tutorials up to 18k likes, money methods, must-install skills, auto-money prompts), rewritten as an original playbook + installable skill.
+**钩子1·痛点共鸣**：Muse 开通了、技能装了一堆，还是不知道第一美元从哪来？
+**钩子2·好奇悬念**：爆款教程的共性打法蒸馏成一条流水线：速通开通→必装技能→四段赚钱提示词→多 AI 公司→内容出片。2026-12-14 升级新增六条新渠道脚本（数字产品上架/Bounty 筛选/一片多用/服务触达/联盟合规/周复盘淘汰），每条带验收标准与止损线。2026-12-15 新增三型内容公式（节日情绪成品/干活现场证据/提示词模板收藏）、Spaces 搭建服务、服务先行定价阶梯、AI UGC 合规版、一建四用。2026-12-16 新增五个爆款新角度的合规化改造：闲置额度台账调度、Bot 交易员纸面模拟、一人多品牌运营系统、官方 CLI 优先选型表、AI 求职助理。
+**钩子3·价值锚定**：教程版 USD 5 / skill+教程包 USD 9.90，一次性个人授权；先把方法跑通，再谈放大。
+**钩子4·真实时效**：热点窗口以周计，方法不落地，额度先过期。
+**钩子5·行动召唤**：评论区留你最想先跑通的渠道（产品/Bounty/内容/服务），高赞渠道做公开实测拆解。
 
-## What's inside
-- 3-minute quickstart: signup, invite credits, account security
-- Must-install skills and the skill-store setup (find-skills)
-- Auto-money prompt framework: screen → verify prizes → watch → sell
-- Run an AI company: multi-AI roles, HQ dashboard, anti-idle rules
-- Cloud-computer watchers and daily standup system
-- Video/content hook formulas that go viral
-- Stop-loss rules (652 submissions, 0 wins — volume is not money)
-
-## 2026-12-15 更新
-- 三型内容公式：节日情绪成品型、AI 干活现场证据型、提示词模板交付型
-- Spaces 搭建服务：把工作流搭成可复用的 Spaces 结构
-- 服务先行：先卖服务验证需求，再沉淀成产品
-- AI UGC 合规版：AI 生成内容标注与合规表达
-- 一建四用：一次搭建，内容、服务、教程、skill 四处复用
-
-## Pricing
-- 教程：$5 一次性个人授权
-- skill + 教程包：$9.90 一次性个人授权
-- 购买请通过下方邮箱联系（暂未提供支付链接）
-
-## Terms
-Personal use only. No redistribution or resale. Workflow guidance only; income is not guaranteed. 不保证赚钱。
-Contact: leishao251@gmail.com (Operator: Shao Lei, Baoji, China)
+不保证收益、不刷量、不多账号、不教绕过平台限制；收入只记到账，对外发布先经本人审定。
+Operator: Shao Lei, Baoji, China. Contact: leishao251@gmail.com
+购买方式：付款链接就绪后更新本页（Dodo 审核中）。
